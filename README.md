@@ -44,3 +44,13 @@ customer_dim — fact_table — store_dim
           DAX MEASURES
 
 Key DAX measures: TOTAL SALES, TOTAL QTY, AVG UNIT PRICE, CUSTOMERS, ACTIVE CUSTOMERS, RETURNING CUSTOMERS %, MONTHLY NEW CUSTOMERS, % YOY SALES, % YOY QTY, % YOY AVG PRICE, % YOY CUSTOMER
+🛠️ Skills demonstrated
+Data cleaning and transformation (Power Query)
+Data modelling (star schema, relationships)
+DAX measures and KPIs
+Interactive visuals: maps, treemaps, waterfall, funnel, ribbon, scatter, KPI cards
+Slicers, filters and dashboard storytelling
+▶️ How to open
+Install Power BI Desktop (free, Windows only)
+Clone or download this repository
+Open the .pbix file of the project you want
