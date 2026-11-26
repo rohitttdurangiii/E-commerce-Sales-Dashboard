@@ -29,7 +29,7 @@ Key insights
 
 🔧 Fill these from your dashboard:
 
-Total Sales: [value], Total Quantity: [value], Customers: [value]
+Total Sales: 150.40 M,Total Quantity : 6 M , Customers: [value]
 Sales grew [x]% year over year, peaking in [month]
 Returning customers make up [x]% of the customer base
 Top location: [location], top division: [division]
