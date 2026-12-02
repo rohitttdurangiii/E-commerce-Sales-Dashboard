@@ -27,13 +27,6 @@ Location-wise total sales (ribbon chart)
 Product-wise description table (unit price, total price, quantity)
 Key insights
 
-🔧 Fill these from your dashboard:
-
-Total Sales: 150.40 M,Total Quantity : 6 M , Customers: [value]
-Sales grew [x]% year over year, peaking in [month]
-Returning customers make up [x]% of the customer base
-Top location: [location], top division: [division]
-Data model
 
 Star schema:
 
